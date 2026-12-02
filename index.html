@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -11,6 +11,10 @@
   <meta name="keywords" content="Ojijo Tom, software developer, computer science, web development, mobile development, Kotlin, Python, JavaScript, Kenya">
   <meta name="author" content="Ojijo Tom">
   <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Ojijo Tom">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
 
   <link rel="canonical" href="https://ojijotom.github.io/ojijo-portfolio/">
 
@@ -1391,7 +1395,20 @@
   <script src="assets/js/main.js"></script>
   <script src="assets/js/projects-api.js"></script>
 
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js", { scope: "./" })
+        .then(registration => {
+          console.log("PWA service worker registered:", registration.scope);
+        })
+        .catch(error => {
+          console.error("PWA service worker registration failed:", error);
+        });
+    });
+  }
+</script>
+
 </body>
 
 </html>
-
