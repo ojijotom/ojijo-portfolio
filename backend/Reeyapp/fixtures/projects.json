@@ -1,0 +1,128 @@
+[
+{
+  "model": "Reeyapp.project",
+  "pk": 1,
+  "fields": {
+    "title": "Career Intelligence",
+    "slug": "career-intelligence",
+    "description": "An intelligent career guidance platform designed to help students identify suitable career paths through skills assessment, academic qualifications, interests and career recommendations.",
+    "category": "web",
+    "technologies": "Python, Django, React, TypeScript, MariaDB",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/CAREER-ADVISER",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T08:42:36.356Z",
+    "updated_at": "2026-12-02T08:42:36.356Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 2,
+  "fields": {
+    "title": "OKLOO – Oasis of Hope Charity Platform",
+    "slug": "okloo-oasis-of-hope-charity-platform",
+    "description": "OKLOO – Oasis of Hope is a full-stack charity platform designed to support community outreach, social empowerment and charitable initiatives. The platform features an organizational website, programme information, a media gallery, donation interfaces and an administrative dashboard. Its backend is built with Node.js and Express, with Firebase Authentication and Firestore for identity and data management, Cloudinary for media handling, and an intended M-Pesa STK Push integration for donations. The project demonstrates full-stack web development, REST API design, cloud services integration, administrative interfaces and digital payment workflow design.",
+    "category": "web",
+    "technologies": "HTML, CSS, JavaScript, Firebase Authentication, MY SQL",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/okloo-charity",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:27:38.166Z",
+    "updated_at": "2026-12-02T10:46:58.373Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 3,
+  "fields": {
+    "title": "Personal Portfolio Website",
+    "slug": "personal-portfolio-website",
+    "description": "A personal portfolio website showcasing my software development skills, technical projects, professional background and contact information. Built with HTML, CSS and JavaScript, the website provides a responsive interface for presenting my work, technical interests and professional profile.",
+    "category": "web",
+    "technologies": "HTML, CSS, JavaScript, Bootstrap",
+    "image_url": "",
+    "project_url": "https://ojijotom.github.io/ojijo-portfolio/",
+    "github_url": "https://github.com/ojijotom/ojijo-portfolio",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:32:42.535Z",
+    "updated_at": "2026-12-02T09:32:42.535Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 4,
+  "fields": {
+    "title": "O-Invest",
+    "slug": "o-inves",
+    "description": "O-Invest is a Kotlin-based Android application prototype that brings together investment-related workflows and everyday financial-service interfaces. Built with Jetpack Compose, it features user registration and login, a financial dashboard, investment deposit functionality using Flutterwave test mode, and interfaces for M-Pesa services, money transfers, airtime, withdrawals and bill payments. The application uses Room for local data persistence and integrates CameraX and Google ML Kit for camera-based face detection. The project demonstrates Android application development, UI design, navigation, local database management and payment API integration.",
+    "category": "mobile",
+    "technologies": "Kotlin, Android, Jetpack Compose, Room, SQLite, OkHttp, CameraX, Google ML Kit, Flutterwave Test API",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/O-Invest",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:35:28.734Z",
+    "updated_at": "2026-12-02T10:43:41.136Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 5,
+  "fields": {
+    "title": "Quick-Pay",
+    "slug": "quick-pay",
+    "description": "Quick-Pay is a Kotlin-based Android payment application prototype designed to demonstrate a streamlined mobile payment experience. Developed using Jetpack Compose, the application features phone number and amount entry, payment workflow navigation, transaction status screens, and local transaction record management using Room persistence. The project demonstrates Android development, modern declarative UI design, navigation architecture, local database integration, and transaction workflow implementation.",
+    "category": "mobile",
+    "technologies": "Kotlin, Android, Jetpack Compose, SQLite",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/Quick-Pay",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:40:08.717Z",
+    "updated_at": "2026-12-02T10:43:23.359Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 6,
+  "fields": {
+    "title": "Munch",
+    "slug": "munch",
+    "description": "Munch is an Android food-ordering application prototype developed using Kotlin and Jetpack Compose. It provides a mobile interface for user registration, browsing food items, managing a shopping cart, entering delivery details and viewing order confirmations. The application demonstrates modern Android UI development, navigation, local persistence with Room, and the design of an end-to-end food-ordering workflow.",
+    "category": "mobile",
+    "technologies": "Kotlin, Android, Jetpack Compose, Room, SQLite,",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/Munch",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:41:56.633Z",
+    "updated_at": "2026-12-02T10:47:42.801Z"
+  }
+},
+{
+  "model": "Reeyapp.project",
+  "pk": 7,
+  "fields": {
+    "title": "ZawadiMart",
+    "slug": "zawadimart",
+    "description": "ZawadiMart is an Android e-commerce marketplace prototype developed using Kotlin and Jetpack Compose. The application provides product management functionality, including adding, editing, listing and deleting products, image selection, user registration and login, and product detail PDF generation. It uses Room Database for local data persistence and demonstrates mobile commerce interface development, CRUD operations, image handling and Android application architecture.",
+    "category": "mobile",
+    "technologies": "Kotlin, Android, Jetpack Compose, Room, SQLite",
+    "image_url": "",
+    "project_url": "",
+    "github_url": "https://github.com/ojijotom/ZawadiMart",
+    "is_featured": true,
+    "is_published": true,
+    "created_at": "2026-12-02T09:43:28.136Z",
+    "updated_at": "2026-12-02T10:47:21.708Z"
+  }
+}
+]
