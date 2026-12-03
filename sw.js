@@ -1,6 +1,6 @@
-﻿"use strict";
+"use strict";
 
-const CACHE_NAME = "ojijo-portfolio-v1";
+const CACHE_NAME = "ojijo-portfolio-v2";
 
 const APP_SHELL = [
   "./",
@@ -10,6 +10,7 @@ const APP_SHELL = [
   "./assets/js/main.js",
   "./assets/js/projects-api.js",
   "./assets/img/favicon.png",
+  "./assets/img/favicon.ico",
   "./assets/img/apple-touch-icon.png",
   "./assets/img/icon-192.png",
   "./assets/img/icon-512.png"
@@ -87,4 +88,3 @@ self.addEventListener("fetch", event => {
     })
   );
 });
-
