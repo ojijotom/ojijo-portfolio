@@ -18,21 +18,38 @@
         throw new Error(`API returned HTTP ${response.status}`);
       }
 
-      const projects = await response.json();
+      const payload = await response.json();
 
-      if (!Array.isArray(projects)) {
-        throw new Error("Invalid projects API response.");
+      const projects = Array.isArray(payload)
+        ? payload
+        : Array.isArray(payload.results)
+          ? payload.results
+          : [];
+
+      console.log("Portfolio projects loaded:", projects.length);
+
+      if (projects.length === 0) {
+        throw new Error("No projects found in API response.");
       }
 
       if (projects.length === 0) return;
 
+      const projectImages = {
+        "career-intelligence": "assets/img/portfolio/portfolio-1.webp",
+        "okloo-oasis-of-hope-charity-platform": "assets/img/portfolio/portfolio-2.webp",
+        "o-inves": "assets/img/portfolio/portfolio-3.webp",
+        "quick-pay": "assets/img/portfolio/portfolio-4.webp",
+        "munch": "assets/img/portfolio/portfolio-5.webp",
+        "zawadimart": "assets/img/portfolio/portfolio-6.webp"
+      };
+
       const existingImages = {
-        "Career Intelligence": "assets/img/portfolio/portfolio-4.webp",
         "Personal Portfolio Website": "assets/img/portfolio/portfolio-2.webp"
       };
 
       container.innerHTML = projects.map(project => {
         const image = project.image_url ||
+          projectImages[project.slug] ||
           existingImages[project.title] ||
           "assets/img/portfolio/portfolio-4.webp";
 
@@ -143,4 +160,6 @@
 
   document.addEventListener("DOMContentLoaded", loadPortfolioProjects);
 })();
+
+
 
