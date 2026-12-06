@@ -118,9 +118,6 @@
 
               <div class="portfolio-meta">
                 <div class="project-tags">${tags}</div>
-                <div class="project-year">
-                  ${project.is_featured ? "Featured Project" : "Portfolio Project"}
-                </div>
               </div>
             </div>
           </div>
