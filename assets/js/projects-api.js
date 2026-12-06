@@ -44,14 +44,14 @@
       };
 
       const existingImages = {
-        "Personal Portfolio Website": "assets/img/portfolio/portfolio-2.webp"
+        "Personal Portfolio Website": "assets/img/portfolio/portfolio-7.webp"
       };
 
       container.innerHTML = projects.map(project => {
         const image = project.image_url ||
           projectImages[project.slug] ||
           existingImages[project.title] ||
-          "assets/img/portfolio/portfolio-4.webp";
+          "assets/img/portfolio/portfolio-7.webp";
 
         const category = project.category === "mobile"
           ? "mobile"
